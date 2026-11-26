@@ -70,6 +70,8 @@
   footer a { color: var(--muted); }
   [hidden] { display: none !important; }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111827">
 </head>
 <body>
 <main>
@@ -132,5 +134,6 @@
   </footer>
 </main>
 <script type="module" src="app.js"></script>
+<script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js")}</script>
 </body>
 </html>
