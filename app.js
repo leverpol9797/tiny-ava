@@ -263,3 +263,6 @@ rmModelLink.onclick = (e) => {
 // Check if already cached on load (loads immediately if cached; otherwise waits for user click)
 initWorker();
 worker.postMessage({ type: "check_cache" });
+
+// expose for srt.js
+window.__tiny = { getWorker: () => { initWorker(); return worker; }, speedEl, pitchEl, rangeEl, encodeWav, outEl };

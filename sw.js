@@ -1,6 +1,6 @@
-const CACHE = 'tiny-ava-v1';
+const CACHE = 'tiny-ava-v4';
 const FILES = [
-  './', 'index.html', 'app.js', 'worker.js', 'style.css',
+  './', 'index.html', 'app.js', 'worker.js', 'srt.js', 'style.css',
   'manifest.json', 'icon-192.png', 'icon-512.png',
   'ort/ort.wasm.min.js', 'ort/ort-wasm-simd-threaded.mjs', 'ort/ort-wasm-simd-threaded.wasm',
   'assets/tiny-ava-parisa.json', 'assets/tiny-ava-parisa.onnx',
